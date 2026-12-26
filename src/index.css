@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "VazirMatn";
+  src:
+    local("MyFont"),
+    url(/Fonts/Vazirmatn-Regular.woff2) format("woff");
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-vazir: "Vazirmatn", sans-serif;
+}
+
+body {
+  font-family: "VazirMatn", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
